@@ -14,3 +14,15 @@ import Currencyapi
 let client = CurrencyApiClient(configuration: .init(apiKey: "YOUR_API_KEY"))
 let latest = try await client.latest(["base_currency": "USD", "currencies": "EUR,GBP"]) 
 ```
+
+## Examples
+
+### Convert amount
+```swift
+let convert = try await client.latest(["base_currency": "USD", "currencies": "EUR"]) // then compute amount * rate
+```
+
+### Historical range
+```swift
+// You can call other endpoints (add helpers as needed)
+```
